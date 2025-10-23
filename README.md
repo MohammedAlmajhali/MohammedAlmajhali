@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi 👋, I'm Mohammed Al-Majhali
+ Master's student in AI | Building smart agents & secure backend systems  
+ Passionate about Backends, LLMs, Cybersecurity, and Cloud Deployment  
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Django](https://img.shields.io/badge/Django-Backend-success)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-informational)
+![LLM](https://img.shields.io/badge/AI-Agents-critical)
 
-<!--
-**MohammedAlmajhali/MohammedAlmajhali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Connect with me
+📍 Based in Malaysia  
+📧 m.k.almajhali@gmail.com  
+🔗 [LinkedIn](https://www.linkedin.com/in/mohammed-almajhali/)
